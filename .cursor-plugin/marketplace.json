@@ -1,0 +1,14 @@
+{
+  "name": "atesen-software",
+  "owner": {
+    "name": "Atesen Software",
+    "email": "support@atesensoftware.com"
+  },
+  "plugins": [
+    {
+      "name": "atesen-accounting",
+      "source": "./plugins/atesen-accounting",
+      "description": "Preview QuickBooks Online and Xero exports, prepare QuickBooks ZIPs and review Xero invoices before bulk corrections. Full exports may require a paid plan or pass."
+    }
+  ]
+}

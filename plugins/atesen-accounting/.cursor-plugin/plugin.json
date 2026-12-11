@@ -1,0 +1,21 @@
+{
+  "name": "atesen-accounting",
+  "displayName": "Atesen Accounting",
+  "version": "1.0.0",
+  "description": "Preview QuickBooks Online and Xero exports, prepare QuickBooks ZIPs and review Xero invoices before bulk corrections. Full exports may require a paid plan or pass.",
+  "author": {
+    "name": "Atesen Software",
+    "email": "support@atesensoftware.com"
+  },
+  "homepage": "https://mcp.atesensoftware.com/",
+  "logo": "assets/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "quickbooks-online",
+    "xero",
+    "attachments",
+    "invoice-pdfs",
+    "bookkeeping"
+  ],
+  "mcpServers": "mcp.json"
+}
